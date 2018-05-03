@@ -13,7 +13,7 @@ Jag ville jobba mer effektivt för att få allt klart med skissen. Jag var även
 * Försöka få feedback av läraren och min study budy.
 
 
-### 2018-04-20
+### 2018-04-27
 
 ## Vad gick bra?
 
