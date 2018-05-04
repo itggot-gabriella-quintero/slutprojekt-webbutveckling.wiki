@@ -29,7 +29,7 @@ När jag såg min skiss för min mobil-anpassade hemsida så blev jag lite tveks
 
 ----------------------------------------------------------
 
-### 2018-05-4
+### 2018-05-04
 
 ## Vad gick bra?
 
