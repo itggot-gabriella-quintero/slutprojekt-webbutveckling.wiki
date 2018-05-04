@@ -26,3 +26,19 @@ När jag såg min skiss för min mobil-anpassade hemsida så blev jag lite tveks
 
 ## Vad ska du göra nästa gång?
 * Koda hemsidan.
+
+----------------------------------------------------------
+
+### 2018-05-4
+
+## Vad gick bra?
+
+Jag höll på att leka med grids för att få reda på hur de fungerar eftersom jag visste verkligen inte hur grids fungerar. Jag har dessutom lagt till några aside och en article som jag behöver i min hemsida för det upplägget jag vill ha i den. Så nästan hela den tiden har jag lekt med grids men har har även photoshopat en bild vilket jag behöver på min hemsida.  
+
+## Vad gick mindre bra?
+
+Eftersom jag har spenderat min tid på grids så är det en konflikt för min tidsplan som jag har. Nu behöver jag kunna lära mig exakt hur den fungerar och jag behöver verkligen fixa mitt upplägg innan deadlinen kommer.
+
+## Vad ska du göra nästa gång?
+* Koda hemsidan.
+* Ha en liten genomgång på grids.
