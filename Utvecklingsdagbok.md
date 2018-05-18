@@ -42,3 +42,19 @@ Eftersom jag har spenderat min tid på grids så är det en konflikt för min ti
 ## Vad ska du göra nästa gång?
 * Koda hemsidan.
 * Ha en liten genomgång på grids.
+
+-----------------------------------------
+
+### 2018-05-17
+
+## Vad gick bra?
+
+Jag 
+
+## Vad gick mindre bra?
+
+Det har gått två veckor och jag har inte gjort någonting och deadlinen närmar sig då det kommer bli stressigt. Jag har glömt bort att stasis var en krav och jag har inte har haft möjligheten att göra stasis. Dessutom har jag glömt bort hur man gör stasis och jag behöver hjälp hur man gör.
+
+## Vad ska du göra nästa gång?
+* Skapa stasis.
+* Göra klart hemsidan så snabbt som möjligt.
