@@ -49,7 +49,7 @@ Eftersom jag har spenderat min tid på grids så är det en konflikt för min ti
 
 ## Vad gick bra?
 
-Jag 
+Det går bättre med grids och jag tror jag har lite mer koll på det än vad jag hade förra gången. Jag har fixat en bild på photoshop som ska vara med på hemsidan.
 
 ## Vad gick mindre bra?
 
