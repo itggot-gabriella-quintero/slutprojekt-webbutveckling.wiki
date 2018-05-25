@@ -58,3 +58,18 @@ Det har gått två veckor och jag har inte gjort någonting och deadlinen närma
 ## Vad ska du göra nästa gång?
 * Skapa stasis.
 * Göra klart hemsidan så snabbt som möjligt.
+
+---------------------------
+### 2018-05-25
+
+## Vad gick bra?
+
+Jag fick hjälp att skapa .erb och hur man använder stasis. Jag har även photoshoppat några bilder och lagt in dem i hemsidan.
+
+## Vad gick mindre bra?
+
+Jag är inte klar och deadlinen är idag. Jag har varit så upptagen med andra saker och jag har spenderat för mycket tid med grids och det ledde till att jag inte hann klar med hemsidan. Många problem uppstod och jag kunde inte lösa dem. Jag har glömt bort att fixa navigationsbaren och jag är verkligen inte nöjd. Jag har även haft problem med att anpassa hemsidan till mobilen.
+
+## Vad ska du göra nästa gång?
+* Lämna in hemsidan för deadlinen är idag.
+
